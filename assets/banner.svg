@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-label="Erwin A. González Bonilla - Automatización con IA, captación de leads y Full Stack">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="1" stop-color="#151a35"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e2e8f0"/>
+      <stop offset="1" stop-color="#94a3b8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#ffffff" stroke-opacity="0.04"/>
+    </pattern>
+  </defs>
+  <style>
+    .title{font:800 40px 'Segoe UI',Inter,Helvetica,Arial,sans-serif;fill:#f8fafc}
+    .sub{font:600 18px 'Segoe UI',Inter,Helvetica,Arial,sans-serif;fill:url(#accent)}
+    .txt{font:400 15px 'Segoe UI',Inter,Helvetica,Arial,sans-serif;fill:#cbd5e1}
+    .mono{font:600 13px Consolas,'Courier New',monospace;fill:#22d3ee}
+    .blink{animation:blink 4s infinite;transform-box:fill-box;transform-origin:center}
+    @keyframes blink{0%,46%,50%,100%{transform:scaleY(1)}48%{transform:scaleY(0.1)}}
+    .pulse{animation:pulse 1.6s ease-in-out infinite}
+    @keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+    .float{animation:float 4s ease-in-out infinite}
+    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+    .bar{animation:talk 1.2s ease-in-out infinite;transform-box:fill-box;transform-origin:bottom}
+    .b2{animation-delay:.2s}.b3{animation-delay:.4s}.b4{animation-delay:.6s}
+    @keyframes talk{0%,100%{transform:scaleY(.3)}50%{transform:scaleY(1)}}
+    .wire{stroke-dasharray:6 8;animation:flow 1.5s linear infinite}
+    @keyframes flow{to{stroke-dashoffset:-28}}
+    .cursor{animation:cur 1s steps(1) infinite}
+    @keyframes cur{50%{opacity:0}}
+  </style>
+
+  <rect width="900" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="900" height="300" rx="18" fill="url(#grid)"/>
+
+  <!-- Texto -->
+  <text x="48" y="70" class="mono">&gt; hola_mundo<tspan class="cursor">_</tspan></text>
+  <text x="48" y="122" class="title">Erwin A. González Bonilla</text>
+  <text x="48" y="156" class="sub">Automatización con IA · Captación de leads · Full Stack</text>
+  <text x="48" y="194" class="txt">Automatizo la captación y gestión de leads con n8n e IA:</text>
+  <text x="48" y="216" class="txt">formularios que reciben, clasifican, registran y notifican.</text>
+  <g transform="translate(48 240)">
+    <rect width="168" height="28" rx="14" fill="#22d3ee" fill-opacity="0.12" stroke="#22d3ee" stroke-opacity="0.5"/>
+    <circle cx="16" cy="14" r="4" fill="#4ade80" class="pulse"/>
+    <text x="28" y="19" class="txt" style="font-size:13px;fill:#e2e8f0">Madrid · Remoto</text>
+    <rect x="180" width="210" height="28" rx="14" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.5"/>
+    <text x="196" y="19" class="txt" style="font-size:13px;fill:#e2e8f0">Abierto a oportunidades</text>
+  </g>
+
+  <!-- Nodos flotantes conectados al robot -->
+  <g fill="none" stroke="url(#accent)" stroke-width="2" class="wire">
+    <path d="M610 70 C640 70 650 110 690 120"/>
+    <path d="M610 230 C640 230 650 190 690 180"/>
+    <path d="M860 70 C830 70 820 110 790 120"/>
+    <path d="M860 230 C830 230 820 190 790 180"/>
+  </g>
+  <g class="float">
+    <rect x="566" y="52" width="44" height="36" rx="8" fill="#1e293b" stroke="#22d3ee"/>
+    <text x="588" y="75" text-anchor="middle" class="mono" style="font-size:11px">n8n</text>
+    <rect x="566" y="212" width="44" height="36" rx="8" fill="#1e293b" stroke="#22d3ee"/>
+    <text x="588" y="235" text-anchor="middle" class="mono" style="font-size:11px">API</text>
+    <rect x="860" y="52" width="30" height="36" rx="8" fill="#1e293b" stroke="#a78bfa"/>
+    <text x="875" y="75" text-anchor="middle" class="mono" style="font-size:11px;fill:#a78bfa">AI</text>
+    <rect x="860" y="212" width="30" height="36" rx="8" fill="#1e293b" stroke="#a78bfa"/>
+    <text x="875" y="235" text-anchor="middle" class="mono" style="font-size:11px;fill:#a78bfa">{ }</text>
+  </g>
+
+  <!-- Robot -->
+  <circle cx="740" cy="150" r="120" fill="url(#glow)"/>
+  <g class="float" style="animation-delay:.5s">
+    <line x1="740" y1="62" x2="740" y2="84" stroke="#94a3b8" stroke-width="4"/>
+    <circle cx="740" cy="56" r="8" fill="#22d3ee" class="pulse"/>
+    <rect x="676" y="84" width="128" height="100" rx="26" fill="url(#metal)"/>
+    <rect x="664" y="116" width="14" height="36" rx="6" fill="#64748b"/>
+    <rect x="802" y="116" width="14" height="36" rx="6" fill="#64748b"/>
+    <rect x="690" y="100" width="100" height="68" rx="18" fill="#0f172a"/>
+    <g fill="#22d3ee">
+      <rect class="blink" x="708" y="116" width="20" height="20" rx="10"/>
+      <rect class="blink" x="752" y="116" width="20" height="20" rx="10"/>
+    </g>
+    <g fill="#a78bfa">
+      <rect class="bar" x="724" y="146" width="5" height="12" rx="2"/>
+      <rect class="bar b2" x="732" y="146" width="5" height="12" rx="2"/>
+      <rect class="bar b3" x="740" y="146" width="5" height="12" rx="2"/>
+      <rect class="bar b4" x="748" y="146" width="5" height="12" rx="2"/>
+    </g>
+    <rect x="696" y="190" width="88" height="56" rx="16" fill="url(#metal)"/>
+    <circle cx="740" cy="218" r="12" fill="#0f172a"/>
+    <circle cx="740" cy="218" r="6" fill="#4ade80" class="pulse"/>
+  </g>
+</svg>

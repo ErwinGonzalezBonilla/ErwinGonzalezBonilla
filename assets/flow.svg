@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-label="Flujo de automatización: formulario, n8n, clasificación por presupuesto, Google Sheets y Gmail">
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .lbl{font:700 14px 'Segoe UI',Inter,Helvetica,Arial,sans-serif;fill:#f8fafc}
+    .sm{font:400 12px 'Segoe UI',Inter,Helvetica,Arial,sans-serif;fill:#94a3b8}
+    .hd{font:600 13px Consolas,'Courier New',monospace;fill:#22d3ee}
+    .wire{fill:none;stroke:url(#accent);stroke-width:2.5;stroke-dasharray:7 9;animation:flow 1.2s linear infinite}
+    @keyframes flow{to{stroke-dashoffset:-32}}
+    .node{fill:#111827;stroke-width:1.5}
+    .on{animation:on 3s ease-in-out infinite}
+    .d1{animation-delay:0s}.d2{animation-delay:.6s}.d3{animation-delay:1.2s}.d4{animation-delay:1.8s}
+    @keyframes on{0%,100%{stroke-opacity:.45}20%{stroke-opacity:1}}
+  </style>
+  <rect width="900" height="260" rx="18" fill="#0b1020"/>
+  <text x="30" y="34" class="hd">// así trabaja un flujo de captación de leads</text>
+
+  <!-- conexiones -->
+  <path class="wire" style="stroke:#22d3ee" d="M170 140 H220"/>
+  <path class="wire" style="stroke:#a78bfa" d="M370 140 H420"/>
+  <path class="wire" d="M570 140 C600 140 600 85 630 85"/>
+  <path class="wire" d="M570 140 C600 140 600 195 630 195"/>
+
+  <!-- 1 Formulario -->
+  <g>
+    <rect class="node on d1" x="30" y="100" width="140" height="80" rx="14" stroke="#22d3ee"/>
+    <rect x="50" y="118" width="40" height="5" rx="2" fill="#475569"/>
+    <rect x="50" y="128" width="60" height="5" rx="2" fill="#475569"/>
+    <rect x="50" y="138" width="50" height="5" rx="2" fill="#475569"/>
+    <text x="50" y="164" class="lbl">Formulario</text>
+    <text x="118" y="132" class="sm">web</text>
+  </g>
+  <!-- 2 n8n -->
+  <g>
+    <rect class="node on d2" x="220" y="100" width="150" height="80" rx="14" stroke="#22d3ee"/>
+    <circle cx="244" cy="128" r="6" fill="none" stroke="#22d3ee" stroke-width="2"/>
+    <circle cx="264" cy="128" r="6" fill="none" stroke="#22d3ee" stroke-width="2"/>
+    <line x1="250" y1="128" x2="258" y2="128" stroke="#22d3ee" stroke-width="2"/>
+    <text x="238" y="160" class="lbl">n8n · Formulario</text>
+    <text x="278" y="132" class="sm">recibe</text>
+  </g>
+  <!-- 3 IA -->
+  <g>
+    <rect class="node on d3" x="420" y="100" width="150" height="80" rx="14" stroke="#a78bfa"/>
+    <path d="M440 118 L452 130 L440 142 L428 130 Z" fill="none" stroke="#a78bfa" stroke-width="2" transform="translate(12 0)"/>
+    <text x="472" y="134" class="sm">presupuesto</text>
+    <text x="438" y="162" class="lbl">Clasifica (IF)</text>
+  </g>
+  <!-- 4a prioritario -->
+  <g>
+    <rect class="node on d4" x="630" y="50" width="240" height="70" rx="14" stroke="#4ade80"/>
+    <text x="650" y="78" class="lbl">Lead prioritario (≥ 300 €)</text>
+    <text x="650" y="100" class="sm">Google Sheets + Gmail (en integración)</text>
+  </g>
+  <!-- 4b estándar -->
+  <g>
+    <rect class="node on d4" x="630" y="160" width="240" height="70" rx="14" stroke="#facc15"/>
+    <text x="650" y="188" class="lbl">Lead estándar</text>
+    <text x="650" y="210" class="sm">Google Sheets + Gmail (en integración)</text>
+  </g>
+</svg>
